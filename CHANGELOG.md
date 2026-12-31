@@ -31,3 +31,19 @@
 ## 2024 (gültig ab 01.01.2024)
 
 Initiale Befüllung des Repos.
+
+## [2026.1] - 2026-12-31
+
+### Fixed
+
+- Sachbezugswert Frühstück monatlich: 71,10 € auf 71,00 € korrigiert.
+- Sachbezugswert Mittagessen monatlich: 137,10 € auf 137,00 € korrigiert.
+- Sachbezugswert Abendessen monatlich: 137,10 € auf 137,00 € korrigiert.
+- Sachbezugswert Vollverpflegung täglich: 11,51 € auf 11,50 € korrigiert.
+- Quellenangaben präzisiert.
+- `latest.json` mit den korrigierten Jahreswerten synchronisiert.
+
+### Compatibility
+
+- Keine Änderungen am JSON-Schema.
+- Vollständig abwärtskompatibel.
