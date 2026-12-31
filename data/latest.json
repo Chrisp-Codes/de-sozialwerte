@@ -1,31 +1,31 @@
 {
   "$schema": "../schema/values.schema.json",
-  "year": 2026,
+  "year": 2027,
   "meta": {
     "last_updated": "2026-12-31",
     "sources": {
-      "sachbezugswerte": "16. SvEV-ÄndVO, BGBl. 2025 I Nr. 377; BMF-Schreiben vom 29.12.2025",
+      "sachbezugswerte": "17. SvEV-ÄndVO vom 26.10.2026, BGBl. 2026 I Nr. 324; BMF-Schreiben vom 11.12.2026, IV C 5 - S 2334/00088/008/011",
       "verpflegungspauschalen": "§ 9 Abs. 4a Satz 3 EStG",
-      "mindestlohn": "§ 1 Nr. 1 MiLoV5, BGBl. 2025 I Nr. 268",
+      "mindestlohn": "§ 1 Nr. 2 MiLoV5, BGBl. 2025 I Nr. 268",
       "minijob": "§ 8 Abs. 1a SGB IV, BAnz AT 20.11.2025 B1"
     }
   },
   "sachbezugswerte": {
     "fruehstueck": {
-      "taeglich": 2.37,
-      "monatlich": 71.00
+      "taeglich": 2.43,
+      "monatlich": 73.00
     },
     "mittagessen": {
-      "taeglich": 4.57,
-      "monatlich": 137.00
+      "taeglich": 4.70,
+      "monatlich": 141.00
     },
     "abendessen": {
-      "taeglich": 4.57,
-      "monatlich": 137.00
+      "taeglich": 4.70,
+      "monatlich": 141.00
     },
     "vollverpflegung": {
-      "taeglich": 11.50,
-      "monatlich": 345.00
+      "taeglich": 11.83,
+      "monatlich": 355.00
     },
     "einheit": "EUR"
   },
@@ -37,15 +37,15 @@
     }
   },
   "mindestlohn": {
-    "brutto_stunde": 13.90,
-    "gueltig_ab": "2026-01-01",
+    "brutto_stunde": 14.60,
+    "gueltig_ab": "2027-01-01",
     "einheit": "EUR"
   },
   "minijob": {
-    "verdienstgrenze_monat": 603.00,
-    "verdienstgrenze_jahr": 7236.00,
+    "verdienstgrenze_monat": 633.00,
+    "verdienstgrenze_jahr": 7596.00,
     "berechnungsformel": "Mindestlohn * 130 / 3, aufgerundet auf volle EUR",
-    "gueltig_ab": "2026-01-01",
+    "gueltig_ab": "2027-01-01",
     "einheit": "EUR"
   }
 }
