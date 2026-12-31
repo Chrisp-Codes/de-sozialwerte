@@ -2,12 +2,12 @@
   "$schema": "../schema/values.schema.json",
   "year": 2025,
   "meta": {
-    "last_updated": "2024-11-15",
+    "last_updated": "2026-12-31",
     "sources": {
-      "sachbezugswerte": "SvEV 2025, 15. ÄndVO, BGBl. I Nr. 329 vom 12.11.2024",
-      "verpflegungspauschalen": "BMF-Schreiben vom 21.11.2024",
-      "mindestlohn": "MiLoG §1, gültig ab 01.01.2025",
-      "minijob": "MiLoG §1 i.V.m. § 8 Abs. 1 Nr. 1 SGB IV"
+      "sachbezugswerte": "15. SvEV-ÄndVO vom 03.12.2024, BGBl. 2024 I Nr. 394; BMF-Schreiben vom 10.12.2024",
+      "verpflegungspauschalen": "§ 9 Abs. 4a Satz 3 EStG",
+      "mindestlohn": "§ 1 Nr. 2 MiLoV4, BGBl. 2023 I Nr. 321",
+      "minijob": "§ 8 Abs. 1a SGB IV, BAnz AT 07.12.2023 B1"
     }
   },
   "sachbezugswerte": {
