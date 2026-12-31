@@ -26,6 +26,12 @@
 
 - `latest.json` auf 2027 aktualisiert.
 
+### Fixed
+
+- Fehlerhafte monatliche Sachbezugswerte für 2024 korrigiert.
+- Amtliche Quellenangaben für 2024 und 2025 präzisiert.
+- Historische Jahresdatensätze auf Richtigkeit überprüft.
+
 ### Compatibility
 
 - Keine Änderungen am JSON-Schema.
