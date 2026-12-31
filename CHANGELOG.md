@@ -32,7 +32,7 @@
 
 Initiale Befüllung des Repos.
 
-## [2026.1] - 2026-12-31
+## Korrekturen 2026 - 2026-12-31
 
 ### Fixed
 
@@ -47,3 +47,22 @@ Initiale Befüllung des Repos.
 
 - Keine Änderungen am JSON-Schema.
 - Vollständig abwärtskompatibel.
+
+## [2027.0] - 2027-01-01
+
+### Added
+
+- Jahresdatensatz `data/2027.json`.
+
+### Changed
+
+- Sachbezugswerte für Verpflegung aktualisiert.
+- Mindestlohn von 13,90 € auf 14,60 € erhöht.
+- Monatliche Minijobgrenze von 603 € auf 633 € erhöht.
+- Jährliche Minijobgrenze von 7.236 € auf 7.596 € erhöht.
+- `latest.json` auf 2027 aktualisiert.
+
+### Unchanged
+
+- Verpflegungspauschalen Inland: 14 € und 28 €.
+- JSON-Schema und bestehende API-Feldnamen.
