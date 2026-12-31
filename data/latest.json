@@ -2,29 +2,29 @@
   "$schema": "../schema/values.schema.json",
   "year": 2026,
   "meta": {
-    "last_updated": "2025-12-19",
+    "last_updated": "2026-12-31",
     "sources": {
-      "sachbezugswerte": "SvEV 2026, 16. ÄndVO, Zustimmung Bundesrat 19.12.2025",
-      "verpflegungspauschalen": "BMF-Schreiben vom 25.11.2025",
-      "mindestlohn": "MiLoG §1, 5. MiLoV, Kabinettsbeschluss 29.10.2025, gültig ab 01.01.2026",
-      "minijob": "MiLoG §1 i.V.m. § 8 Abs. 1 Nr. 1 SGB IV"
+      "sachbezugswerte": "16. SvEV-ÄndVO, BGBl. 2025 I Nr. 377; BMF-Schreiben vom 29.12.2025",
+      "verpflegungspauschalen": "§ 9 Abs. 4a Satz 3 EStG",
+      "mindestlohn": "§ 1 Nr. 1 MiLoV5, BGBl. 2025 I Nr. 268",
+      "minijob": "§ 8 Abs. 1a SGB IV, BAnz AT 20.11.2025 B1"
     }
   },
   "sachbezugswerte": {
     "fruehstueck": {
       "taeglich": 2.37,
-      "monatlich": 71.10
+      "monatlich": 71.00
     },
     "mittagessen": {
       "taeglich": 4.57,
-      "monatlich": 137.10
+      "monatlich": 137.00
     },
     "abendessen": {
       "taeglich": 4.57,
-      "monatlich": 137.10
+      "monatlich": 137.00
     },
     "vollverpflegung": {
-      "taeglich": 11.51,
+      "taeglich": 11.50,
       "monatlich": 345.00
     },
     "einheit": "EUR"
