@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>de-sozialwerte | Deutsche Sozial- und Steuerkennzahlen</title>
+
+  <meta name="description"
+    content="Aktuelle und historische deutsche Sozialwerte, Mindestlohn, Minijobgrenzen, Sachbezugswerte und Verpflegungspauschalen.">
+
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/app.js" defer></script>
+</head>
+
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./">
+        <span class="brand-mark">de</span>
+        <span>sozialwerte</span>
+      </a>
+
+      <nav class="header-actions">
+        <button id="languageToggle" class="button button-ghost"
+          type="button" aria-label="Sprache wechseln">
+          EN
+        </button>
+
+        <button id="themeToggle" class="button button-ghost"
+          type="button" aria-label="Farbschema wechseln">
+          Design
+        </button>
+
+        <a class="button button-outline"
+          href="https://github.com/Chrisp-Codes/de-sozialwerte">
+          GitHub
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section class="hero">
+      <div class="eyebrow" data-i18n="eyebrow">
+        Offene Daten für Deutschland
+      </div>
+
+      <h1 data-i18n="headline">
+        Sozialwerte auf einen Blick.
+      </h1>
+
+      <p class="hero-description" data-i18n="description">
+        Amtlich belegte Sozial- und Steuerkennzahlen.
+        Übersichtlich, kostenlos und maschinenlesbar.
+      </p>
+    </section>
+
+    <section class="toolbar" aria-label="Datenauswahl">
+
+      <div class="field">
+        <label for="yearSelect" data-i18n="year">
+          Kalenderjahr
+        </label>
+        <select id="yearSelect" disabled>
+          <option>Wird geladen ...</option>
+        </select>
+      </div>
+
+      <div class="field search-field">
+        <label for="searchInput" data-i18n="search">
+          Kennzahlen suchen
+        </label>
+        <input type="search" id="searchInput"
+          placeholder="z. B. Mindestlohn"
+          autocomplete="off">
+      </div>
+
+      <label class="compare-toggle">
+        <input type="checkbox" id="compareToggle">
+        <span data-i18n="compare">Mit Vorjahr vergleichen</span>
+      </label>
+
+    </section>
+
+    <div id="dataStatus" class="data-status" role="status">
+      Jahresdaten werden geladen ...
+    </div>
+
+    <section id="summary" class="summary-grid"
+      aria-label="Wichtige Kennzahlen">
+    </section>
+
+    <nav class="category-nav" aria-label="Kategorien">
+      <a href="#sachbezugswerte" data-i18n="benefits">
+        Sachbezüge
+      </a>
+      <a href="#verpflegungspauschalen" data-i18n="allowances">
+        Verpflegungspauschalen
+      </a>
+      <a href="#mindestlohn" data-i18n="minimumWage">
+        Mindestlohn
+      </a>
+      <a href="#minijob" data-i18n="minijob">
+        Minijob
+      </a>
+    </nav>
+
+    <div id="dataSections" class="data-sections">
+    </div>
+
+    <section id="api" class="api-section">
+      <div>
+        <h2 data-i18n="apiTitle">Daten für eigene Anwendungen</h2>
+
+        <p data-i18n="apiDescription">
+          Alle Kennzahlen stehen auch als JSON zur freien
+          Verwendung bereit.
+        </p>
+      </div>
+
+      <div class="api-endpoint">
+        <code id="apiUrl">data/latest.json</code>
+
+        <button id="copyApi" class="button button-outline"
+          type="button" data-i18n="copy">
+          Kopieren
+        </button>
+
+        <a id="openApi" class="button button-primary"
+          href="data/latest.json" data-i18n="openJson">
+          JSON öffnen
+        </a>
+      </div>
+
+      <button id="shareLink" class="button button-outline"
+        type="button" data-i18n="share">
+        Link zu dieser Ansicht kopieren
+      </button>
+    </section>
+
+    <noscript>
+      <p>
+        Bitte aktiviere JavaScript, um die interaktive
+        Datenübersicht zu verwenden.
+      </p>
+      <a href="data/latest.json">JSON-Daten direkt öffnen</a>
+    </noscript>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>de-sozialwerte</strong>
+        <p data-i18n="disclaimer">
+          Keine Rechts- oder Steuerberatung.
+          Maßgeblich sind die amtlichen Quellen.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <a href="https://github.com/Chrisp-Codes/de-sozialwerte/blob/main/CHANGELOG.md">
+          Changelog
+        </a>
+        <a href="https://github.com/Chrisp-Codes/de-sozialwerte/blob/main/LICENSE">
+          MIT License
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" hidden></div>
+
+</body>
+</html>
