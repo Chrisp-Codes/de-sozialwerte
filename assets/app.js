@@ -90,7 +90,7 @@ const translations = {
 
   en: {
     eyebrow: 'Open data for Germany',
-    headline: 'Social reference values at a glance.',
+    headline: 'Social data at a glance.',
     description: 'Officially sourced social security and tax reference values. Clear, free and machine-readable.',
     year: 'Calendar year',
     search: 'Search reference values',
@@ -157,12 +157,12 @@ const categories = [
     label: 'benefits',
     rows: [
       ['fruehstueck.taeglich', 'breakfastDay'],
-      ['fruehstueck.monatlich', 'breakfastMonth'],
       ['mittagessen.taeglich', 'lunchDay'],
-      ['mittagessen.monatlich', 'lunchMonth'],
       ['abendessen.taeglich', 'dinnerDay'],
-      ['abendessen.monatlich', 'dinnerMonth'],
       ['vollverpflegung.taeglich', 'fullDay'],
+      ['fruehstueck.monatlich', 'breakfastMonth'],
+      ['mittagessen.monatlich', 'lunchMonth'],
+      ['abendessen.monatlich', 'dinnerMonth'],
       ['vollverpflegung.monatlich', 'fullMonth']
     ]
   },
