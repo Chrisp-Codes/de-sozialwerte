@@ -2,30 +2,30 @@
   "$schema": "../schema/values.schema.json",
   "year": 2024,
   "meta": {
-    "last_updated": "2023-11-17",
+    "last_updated": "2026-12-31",
     "sources": {
-      "sachbezugswerte": "SvEV 2024, BGBl. I Nr. 329 vom 17.11.2023",
-      "verpflegungspauschalen": "BMF-Schreiben vom 21.11.2023",
-      "mindestlohn": "MiLoG §1, gültig ab 01.01.2024",
-      "minijob": "MiLoG §1 i.V.m. § 8 Abs. 1 Nr. 1 SGB IV"
+      "sachbezugswerte": "14. SvEV-ÄndVO vom 27.11.2023, BGBl. 2023 I Nr. 328; BMF-Schreiben vom 07.12.2023",
+      "verpflegungspauschalen": "§ 9 Abs. 4a Satz 3 EStG",
+      "mindestlohn": "§ 1 Nr. 1 MiLoV4, BGBl. 2023 I Nr. 321",
+      "minijob": "§ 8 Abs. 1a SGB IV, BAnz AT 07.12.2023 B1"
     }
   },
   "sachbezugswerte": {
     "fruehstueck": {
       "taeglich": 2.17,
-      "monatlich": 65.10
+      "monatlich": 65.00
     },
     "mittagessen": {
       "taeglich": 4.13,
-      "monatlich": 123.90
+      "monatlich": 124.00
     },
     "abendessen": {
       "taeglich": 4.13,
-      "monatlich": 123.90
+      "monatlich": 124.00
     },
     "vollverpflegung": {
       "taeglich": 10.43,
-      "monatlich": 312.90
+      "monatlich": 313.00
     },
     "einheit": "EUR"
   },
